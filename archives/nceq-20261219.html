@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北海道・三陸沖後発地震注意情報（2026年12月） — 分散型防災データ利活用研究会</title>
+<meta name="description" content="2026年12月19日に発表された北海道・三陸沖後発地震注意情報に合わせ、避難先と避難経路を対象地域の表示で開けるようにした地図です。研究会による試作で、公的な災害情報ではありません。">
+<!-- SEO:start -->
+<link rel="canonical" href="https://copernicus.gr.jp/archives/nceq-20261219.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="分散型防災データ利活用研究会">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://copernicus.gr.jp/archives/nceq-20261219.html">
+<meta property="og:title" content="北海道・三陸沖後発地震注意情報（2026年12月） — 分散型防災データ利活用研究会">
+<meta property="og:description" content="避難先と避難経路を、対象地域の表示で開けるようにした地図です。研究会による試作で、公的な災害情報ではありません。">
+<meta property="og:image" content="https://copernicus.gr.jp/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<!-- SEO:end -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050a18'/%3E%3Cellipse cx='32' cy='32' rx='24' ry='11' fill='none' stroke='%235b9be6' stroke-width='3' transform='rotate(-24 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23ffd600'/%3E%3Ccircle cx='14' cy='40' r='4' fill='%235b9be6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../home.css?v=48">
+
+<!-- 閲覧数の集計（GoatCounter）。Cookieを使わず、IPアドレスやUser-Agentも保存しません -->
+<script data-goatcounter="https://copernicus-tokyo.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header class="hd">
+  <div class="hd__in">
+    <a class="hd__brand" href="../index.html">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <circle cx="17" cy="17" r="16" fill="#050a18"/>
+        <circle cx="17" cy="17" r="2.4" fill="#ffd600"/>
+        <ellipse cx="17" cy="17" rx="12.5" ry="6" fill="none" stroke="#5b9be6" stroke-width="1.1" transform="rotate(-24 17 17)"/>
+        <circle cx="7.6" cy="21.4" r="1.5" fill="#5b9be6"/>
+      </svg>
+      <span class="hd__name">分散型防災データ利活用研究会<small>Copernicus Project</small></span>
+    </a>
+    <nav>
+      <ul class="hd__nav">
+        <li><a href="../index.html#about">この会について</a></li>
+        <li><a href="../index.html#works">成果物</a></li>
+        <li><a href="../index.html#members">組織体制</a></li>
+        <li><a href="../records.html">活動記録</a></li>
+        <li><a href="../kiyaku.html">規約</a></li>
+        <li class="is-story"><a href="../story.html">コンセプト</a></li>
+        <li><a class="hd__cta" href="../index.html#join">入会案内</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="sec">
+
+  <div class="sec__head">
+    <span class="sec__label">Archives / December 2026</span>
+    <h1 class="sec__title">北海道・三陸沖後発地震注意情報</h1>
+    <p class="sec__note">
+      2026年12月18日21時54分、北海道東方沖を震源とするマグニチュード7.4（暫定値）の地震があり、
+      12月19日0時15分に気象庁から「北海道・三陸沖後発地震注意情報」が<b>発表</b>されました。
+      避難先と避難経路を確かめるための地図を、対象地域の表示で開けるようにしました。
+    </p>
+  </div>
+
+  <div class="nceq">
+    <p class="nceq__k">特別な注意の呼び掛けは 2026年12月25日22時まで</p>
+    <p class="nceq__t">大規模地震が起きる可能性が、平常時より相対的に高まっていることを知らせる情報です</p>
+    <p class="nceq__w">揺れを感じたり、津波警報等が発表されたりしたら、直ちに避難してください。</p>
+    <div class="nceq__b">
+      <p><b>大規模地震が必ず起きるという意味ではありません。</b>気象庁は「呼び掛け期間中に大規模地震が
+        必ず発生するわけではない」としています。求められているのは避難を始めることではなく、
+        <b>日頃からの地震への備えを再確認し、すぐに逃げられる態勢を保ったうえで、
+        ふだんの暮らしや社会経済活動を続けること</b>です。</p>
+      <p>1週間以内に大規模地震が発生する可能性は、
+        注意情報の発表時で<b>約1%</b>（世界の地震発生統計から、1,529事例中19事例）、
+        <b>平常時は約0.1%</b>（地震調査委員会の長期評価から）とされています。
+        気象庁・防災庁の資料によります。</p>
+      <p>対象は、北海道63・青森28・岩手23・宮城35・福島10・茨城9・千葉14の、
+        あわせて182市町村です。ご自身の避難先と、そこまでの道を、
+        落ち着いているうちに確かめておくための地図です。</p>
+      <p><b>避難の判断と行動は、気象庁・防災庁・お住まいの市町村の情報に従ってください。</b>
+        研究会が地震の予知や独自の見通しを示すものではありません。</p>
+    </div>
+    <ul class="nceq__n">
+      <li>出典：
+        <a href="https://www.jma.go.jp/bosai/nceq/" target="_blank" rel="noopener">気象庁 北海道・三陸沖後発地震注意情報</a>／
+        <a href="https://www.jma.go.jp/jma/press/2612/19b/202612190045.html" target="_blank" rel="noopener">報道発表（2026年12月19日）</a>／
+        <a href="https://www.jma.go.jp/jma/press/2612/19b/nceq01.pdf" target="_blank" rel="noopener">別添1 気象庁資料（PDF）</a>／
+        <a href="https://www.jma.go.jp/jma/press/2612/19b/nceq02.pdf" target="_blank" rel="noopener">別添2 防災庁資料（PDF）</a></li>
+      <li>「直ちに避難」と防災対応は<b>別添2（防災庁）</b>、「相対的に高まっている」と約1%は<b>別添1（気象庁）</b>、
+        平常時の約0.1%は<b>別添2（防災庁）</b>によります。</li>
+    </ul>
+  </div>
+
+  <!-- 畳んだ状態で始める。命にかかわる一文は上の .nceq に出してあるので、
+       ここに畳んでよい（details なので検索・印刷では中身も出る） -->
+  <details class="notice notice--fold">
+    <summary class="notice__t">はじめにお読みください<span class="notice__sum">研究会による試作であること、浸水想定の見方、データの届き方など5つ</span></summary>
+    <ul class="notice__l">
+      <li>
+        <span class="notice__n">!</span>
+        <div>
+          <p class="notice__h">これは研究会による試作です</p>
+          <p class="notice__d">
+            公的な災害情報ではありません。実際の避難や災害対応の判断は、
+            気象庁、防災庁、自治体など<b>発表元の情報</b>に従ってください。
+            地震の規模などは速報値を含むため、後日修正されることがあります。
+          </p>
+        </div>
+      </li>
+      <li>
+        <span class="notice__n">2</span>
+        <div>
+          <p class="notice__h">津波浸水想定は、最大クラスを想定した図です</p>
+          <p class="notice__d">
+            重ねている「津波浸水想定(最大規模)」と「日本海溝・千島海溝沿いの巨大地震による浸水想定図」は、
+            <b>起こりうる最大クラスの津波を想定した図</b>です。実際の浸水と一致するものではありません。
+            逃げる先を考えるための目安としてご覧ください。
+          </p>
+        </div>
+      </li>
+      <li>
+        <span class="notice__n">3</span>
+        <div>
+          <p class="notice__h">データは、つくった組織から直接届きます</p>
+          <p class="notice__d">
+            気象庁、国土地理院、国土交通省──それぞれの公開webサーバから、
+            お手元のブラウザへ<b>直接</b>届きます。中継も加工も挟まないので、
+            各組織が更新した内容がそのまま反映されます。
+            レイヤーごとに取得先のサーバが異なるため、応答が返った順に重なっていきます。
+          </p>
+        </div>
+      </li>
+      <li>
+        <span class="notice__n">4</span>
+        <div>
+          <p class="notice__h">一部の地図は会員向けです</p>
+          <p class="notice__d">
+            実際に開設された避難所や、通れた道、交通情報は、
+            提供条件の整理が済んでいないため<b>公開サイトには収録していません</b>。
+            会員向けの地図では、レイヤー一覧に<b>非表示の状態で並べて</b>あります。
+            チェックを入れると表示されます。閲覧には研究会の認証が必要です。
+          </p>
+        </div>
+      </li>
+      <li>
+        <span class="notice__n">5</span>
+        <div>
+          <p class="notice__h">このページは記録として残します</p>
+          <p class="notice__d">
+            2026年12月19日に作成したものです。<b>特別な注意の呼び掛けが終わった後も、
+            記録として残します。</b>トップページでの案内は、呼び掛けの期間が過ぎた時点で下ろします。
+            重ねているレイヤーは、開いた時点の最新のデータが表示されます。
+          </p>
+        </div>
+      </li>
+    </ul>
+  </details>
+
+  <div class="sets">
+      <article class="set">
+        <div class="set__h">
+          <span class="set__n">1</span>
+          <div><h2 class="set__t">対象地域（北海道〜千葉）で見る</h2></div>
+        </div>
+        <p class="set__d">色別標高図を背景に、日本海溝・千島海溝沿いの巨大地震による浸水想定図と、津波浸水想定、指定緊急避難場所、道路を重ねます。注意情報の対象となっている182市町村が、ひと続きで見える範囲で開きます。</p>
+        <p class="set__lt">重ねているレイヤー（5種）</p>
+        <ul class="set__l"><li>DenshiKokudo:relief</li><li>日本海溝・千島海溝沿いの巨大地震による浸水想定図</li><li>津波浸水想定(最大規模)</li><li>地理院 指定緊急避難場所</li><li>道路(国土技術研究センター)</li></ul>
+        <a class="set__go" href="https://svgmap.org/demos/demo1/#xywh=global:137.0,33.9,8.0,12.0&amp;visibleLayer=DenshiKokudo%3Arelief,%E6%97%A5%E6%9C%AC%E6%B5%B7%E6%BA%9D%E3%83%BB%E5%8D%83%E5%B3%B6%E6%B5%B7%E6%BA%9D%E6%B2%BF%E3%81%84%E3%81%AE%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E3%81%AB%E3%82%88%E3%82%8B%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A%E5%9B%B3,%E6%B4%A5%E6%B3%A2%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A(%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1),%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E7%B7%8A%E6%80%A5%E9%81%BF%E9%9B%A3%E5%A0%B4%E6%89%80,%E9%81%93%E8%B7%AF(%E5%9B%BD%E5%9C%9F%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC)&amp;hiddenLayer=OpenStreetMap(Global)&amp;layerListOpen=true&amp;hiddenFilter=true&amp;filterKeepLayer=%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E9%81%BF%E9%9B%A3%E6%89%80" target="_blank" rel="noopener">この地図を開く</a>
+        <a class="set__go set__go--mem" href="https://www.svgmap.org/devinfo/devkddi/lvl0.1/d2i2map/mapMashupTester.html#xywh=global:137.0,33.9,8.0,12.0&amp;visibleLayer=DenshiKokudo%3Arelief,%E6%97%A5%E6%9C%AC%E6%B5%B7%E6%BA%9D%E3%83%BB%E5%8D%83%E5%B3%B6%E6%B5%B7%E6%BA%9D%E6%B2%BF%E3%81%84%E3%81%AE%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E3%81%AB%E3%82%88%E3%82%8B%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A%E5%9B%B3,%E6%B4%A5%E6%B3%A2%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A(%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1),%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E7%B7%8A%E6%80%A5%E9%81%BF%E9%9B%A3%E5%A0%B4%E6%89%80,%E9%81%93%E8%B7%AF(%E5%9B%BD%E5%9C%9F%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC)&amp;hiddenLayer=OpenStreetMap(Global)&amp;layerListOpen=true&amp;hiddenFilter=true&amp;filterKeepLayer=%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E9%81%BF%E9%9B%A3%E6%89%80,%E9%96%8B%E8%A8%AD%E9%81%BF%E9%9B%A3%E6%89%80(%E6%9C%AA%E6%9D%A5%E5%85%B1%E7%94%9F%E7%81%BD%E5%AE%B3%E6%95%91%E6%8F%B4%E3%83%9E%E3%83%83%E3%83%97),%E9%80%9A%E3%82%8C%E3%81%9F%E9%81%93(TOYOTA%3A%E7%81%BD%E5%AE%B3%E6%99%82),%E4%BA%A4%E9%80%9A%E6%83%85%E5%A0%B1(JARTIC)" target="_blank" rel="noopener"><span class="set__key">会員向け</span>地図はこちら</a>
+        <p class="set__tip">見たい市町村まで拡大し、アイコンや丸印をクリックすると詳しい情報が出ます。この範囲は読み込みに1分ほどかかることがあります。<b>指定避難所</b>はレイヤー一覧に残してありますので、拡大してからチェックを入れると出ます。</p>
+      </article>
+      <article class="set">
+        <div class="set__h">
+          <span class="set__n">2</span>
+          <div><h2 class="set__t">道東（釧路・根室・別海）で見る</h2></div>
+        </div>
+        <p class="set__d">同じ組み合わせを、今回の地震で震度5強を観測した別海町のあたりで開きます。海岸沿いの浸水想定と、避難場所の位置を近くで確かめられます。他の地域をご覧になるときは、この地図から動かしてお使いください。</p>
+        <p class="set__lt">重ねているレイヤー（6種）</p>
+        <ul class="set__l"><li>DenshiKokudo:relief</li><li>日本海溝・千島海溝沿いの巨大地震による浸水想定図</li><li>津波浸水想定(最大規模)</li><li>地理院 指定緊急避難場所</li><li>地理院 指定避難所</li><li>道路(国土技術研究センター)</li></ul>
+        <a class="set__go" href="https://svgmap.org/demos/demo1/#xywh=global:144.0,42.3,3.0,2.2&amp;visibleLayer=DenshiKokudo%3Arelief,%E6%97%A5%E6%9C%AC%E6%B5%B7%E6%BA%9D%E3%83%BB%E5%8D%83%E5%B3%B6%E6%B5%B7%E6%BA%9D%E6%B2%BF%E3%81%84%E3%81%AE%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E3%81%AB%E3%82%88%E3%82%8B%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A%E5%9B%B3,%E6%B4%A5%E6%B3%A2%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A(%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1),%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E7%B7%8A%E6%80%A5%E9%81%BF%E9%9B%A3%E5%A0%B4%E6%89%80,%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E9%81%BF%E9%9B%A3%E6%89%80,%E9%81%93%E8%B7%AF(%E5%9B%BD%E5%9C%9F%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC)&amp;hiddenLayer=OpenStreetMap(Global)&amp;layerListOpen=true&amp;hiddenFilter=true" target="_blank" rel="noopener">この地図を開く</a>
+        <a class="set__go set__go--mem" href="https://www.svgmap.org/devinfo/devkddi/lvl0.1/d2i2map/mapMashupTester.html#xywh=global:144.0,42.3,3.0,2.2&amp;visibleLayer=DenshiKokudo%3Arelief,%E6%97%A5%E6%9C%AC%E6%B5%B7%E6%BA%9D%E3%83%BB%E5%8D%83%E5%B3%B6%E6%B5%B7%E6%BA%9D%E6%B2%BF%E3%81%84%E3%81%AE%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E3%81%AB%E3%82%88%E3%82%8B%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A%E5%9B%B3,%E6%B4%A5%E6%B3%A2%E6%B5%B8%E6%B0%B4%E6%83%B3%E5%AE%9A(%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1),%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E7%B7%8A%E6%80%A5%E9%81%BF%E9%9B%A3%E5%A0%B4%E6%89%80,%E5%9C%B0%E7%90%86%E9%99%A2%20%E6%8C%87%E5%AE%9A%E9%81%BF%E9%9B%A3%E6%89%80,%E9%81%93%E8%B7%AF(%E5%9B%BD%E5%9C%9F%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC)&amp;hiddenLayer=OpenStreetMap(Global)&amp;layerListOpen=true&amp;hiddenFilter=true&amp;filterKeepLayer=%E9%96%8B%E8%A8%AD%E9%81%BF%E9%9B%A3%E6%89%80(%E6%9C%AA%E6%9D%A5%E5%85%B1%E7%94%9F%E7%81%BD%E5%AE%B3%E6%95%91%E6%8F%B4%E3%83%9E%E3%83%83%E3%83%97),%E9%80%9A%E3%82%8C%E3%81%9F%E9%81%93(TOYOTA%3A%E7%81%BD%E5%AE%B3%E6%99%82),%E4%BA%A4%E9%80%9A%E6%83%85%E5%A0%B1(JARTIC)" target="_blank" rel="noopener"><span class="set__key">会員向け</span>地図はこちら</a>
+        <p class="set__tip">アイコンや丸印をクリックすると詳しい情報が出ます。背景の色別標高図は、暖色ほど高い土地です。</p>
+      </article>
+  </div>
+
+  <p class="sets__note">
+    ここで使っている組み合わせは、目的別レイヤーセットの
+    <a href="../layersets.html">1「どこへ、どの経路で逃げるか」</a>と同じものです。
+    開く範囲を変えただけで、新しい地図を作ったわけではありません。
+    <b>同じ考え方は、災害の種類が変わっても使えます。</b>
+  </p>
+
+  <a class="doc__back" href="../index.html">トップページに戻る</a>
+
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__b">
+      <span>分散型防災データ利活用研究会</span>
+      <span class="ft__c">&copy; Distributed Disaster-Data Utilization Study Group</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

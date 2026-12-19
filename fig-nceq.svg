@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img"
+     aria-label="北海道・三陸沖後発地震注意情報。2026年12月19日0時15分発表、12月25日22時まで、対象は北海道から千葉県までの182市町村。大規模地震が起きる可能性が平常時より相対的に高まっていることを知らせる情報で、揺れを感じたり津波警報等が発表されたりしたら直ちに避難すること、すぐに逃げられる態勢を保ったうえでふだんの暮らしを続けることを示した図">
+<!-- 表示幅は約454px（縮小率0.28倍）。本文文字は42px以上とし、画面上で12px相当を確保している -->
+<defs>
+  <linearGradient id="bgn" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#faeecd"/>
+  </linearGradient>
+</defs>
+
+<rect width="1600" height="1000" fill="url(#bgn)"/>
+
+<g font-family="'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic UI','Meiryo',sans-serif">
+
+  <rect x="80" y="96" width="10" height="128" fill="#c9a800"/>
+  <text x="118" y="164" font-size="68" font-weight="700" fill="#12203a">北海道・三陸沖後発地震注意情報</text>
+  <text x="118" y="216" font-size="40" fill="#5a6b87">2026年12月19日 0:15 発表 ／ 12月25日 22:00 まで</text>
+
+  <!-- 期間限定であることを、ひと目で分かる帯にする -->
+  <g>
+    <rect x="80" y="276" width="360" height="72" rx="36" fill="#c9a800"/>
+    <text x="260" y="324" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">期間限定</text>
+    <text x="474" y="324" font-size="40" fill="#5a6b87">対象は北海道から千葉県までの182市町村</text>
+  </g>
+
+  <line x1="80" y1="396" x2="1520" y2="396" stroke="#ecdfae" stroke-width="3"/>
+
+  <text x="80" y="454" font-size="42" font-weight="700" fill="#9a7f00">大規模地震の可能性が、平常時より相対的に高まっています</text>
+  <text x="80" y="506" font-size="42" fill="#5a6b87">必ず起きるという意味ではありません</text>
+
+  <!-- 揺れたときの行動。見落とされないよう赤で独立させる（防災庁 別添2） -->
+  <g>
+    <rect x="80" y="544" width="1440" height="88" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="3"/>
+    <rect x="80" y="544" width="14" height="88" rx="4" fill="#c62828"/>
+    <text x="126" y="600" font-size="44" font-weight="700" fill="#8e1a16">揺れを感じたり、津波警報等が発表されたりしたら、直ちに避難</text>
+  </g>
+
+  <g font-size="42" fill="#12203a">
+    <circle cx="106" cy="690" r="9" fill="#c9a800"/><text x="140" y="705">すぐに逃げられる態勢を保って、ふだんの暮らしを続ける</text>
+    <circle cx="106" cy="752" r="9" fill="#c9a800"/><text x="140" y="767">避難先と、そこまでの道を、落ち着いているうちに確かめる</text>
+  </g>
+
+  <!-- y=840 より下は、スライドのリンク帯が重なるため空けておく -->
+
+</g>
+</svg>
